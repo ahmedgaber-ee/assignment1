@@ -1,0 +1,6 @@
+platform: Windows-10-10.0.19045-SP0
+python: 3.13.1
+numpy: 2.2.5
+processor: Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz
+memory_gb: 7.92
+total_runtime_seconds: 1980.550850
